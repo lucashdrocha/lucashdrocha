@@ -16,8 +16,8 @@ Analista de dados em formação, vindo da comunicação e das operações de apo
 
 | Projeto | Descrição | Ferramentas |
 |---|---|---|
+| [Fórmula 1 e mudanças de regulamento](https://github.com/lucashdrocha/f1-regulations-analysis) | As mudanças de regulamento de 2009 a 2026 tornaram a F1 mais competitiva? Análise de 526 corridas e dashboard de 3 páginas | Python · Jupyter · Power BI |
 | [Satisfação dos formandos @ CESAE Digital](https://github.com/lucashdrocha/satisfacao-formandos-cesae) | Projeto final em equipa: questionários de satisfação, análise de sentimento dos comentários e dashboard de 6 páginas | Python · Power BI · DAX |
-| Fórmula 1 e mudanças de regulamento *(em curso)* | Como as mudanças de regulamento do século XXI afetaram a competitividade na F1 | Python · SQL · Power BI |
 
 ### In English
 
@@ -25,4 +25,4 @@ Data analyst in training (CESAE Digital) with a background in communications and
 
 ### Contacto
 
-🌐 [lucashdrocha.com](https://www.lucashdrocha.com) · 💼 [LinkedIn](https://www.linkedin.com/in/lucashdrocha/)
+💼 [LinkedIn](https://www.linkedin.com/in/lucashdrocha/)
