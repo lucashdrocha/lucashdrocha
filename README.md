@@ -25,4 +25,4 @@ Data analyst in training (CESAE Digital) with a background in communications and
 
 ### Contacto
 
-💼 [LinkedIn](https://www.linkedin.com/in/lucashdrocha/)
+🌐 [Portfólio](https://lucashdrocha.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/lucashdrocha/)
