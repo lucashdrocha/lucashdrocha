@@ -16,7 +16,7 @@ Data analyst in training, coming from communication and customer operations. I l
 
 | Project | Description | Tools |
 |---|---|---|
-| [F1 regulation changes](https://github.com/lucashdrocha/f1-regulations-analysis) | Did the 2009–2026 rule changes make Formula 1 more competitive? Analysis of 526 races and a 3-page dashboard | Python · Jupyter · Power BI |
+| [F1 regulation changes](https://github.com/lucashdrocha/f1-regulations-analysis) | Did the 2009–2026 rule changes make Formula 1 more competitive? Analysis of 526 races and a 5-page dashboard | Python · Jupyter · Power BI |
 | [Student satisfaction @ CESAE Digital](https://github.com/lucashdrocha/satisfacao-formandos-cesae) | Final team project: satisfaction surveys, sentiment analysis of written comments and a 6-page dashboard | Python · Power BI · DAX |
 | [Hotel Rocha: star schema](https://github.com/lucashdrocha/hotel-rocha-sql) | From a booking database to a star schema, with ETL, quality checks and 8 business questions (synthetic data) | SQL Server · T-SQL |
 | [Sales ETL](https://github.com/lucashdrocha/sales-etl-mysql) | Pipeline that cleans a messy sales file, rejects bad rows with a reason and loads the rest without duplicates (synthetic data) | Python · MySQL · pytest |
